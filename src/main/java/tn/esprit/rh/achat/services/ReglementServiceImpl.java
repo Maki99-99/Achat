@@ -5,11 +5,12 @@ import org.springframework.stereotype.Service;
 import tn.esprit.rh.achat.entities.Reglement;
 import tn.esprit.rh.achat.repositories.FactureRepository;
 import tn.esprit.rh.achat.repositories.ReglementRepository;
-
+import lombok.RequiredArgsConstructor;
 import java.util.Date;
 import java.util.List;
 
 @Service
+@RequiredArgsConstructor
 public class ReglementServiceImpl implements IReglementService {
 
 	@Autowired

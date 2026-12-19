@@ -6,7 +6,7 @@ import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.web.bind.annotation.*;
 import tn.esprit.rh.achat.entities.Facture;
 import tn.esprit.rh.achat.services.IFactureService;
-
+import lombok.RequiredArgsConstructor;
 import java.util.Date;
 import java.util.List;
 
@@ -15,6 +15,7 @@ import java.util.List;
 @Api(tags = "Gestion des factures")
 @RequestMapping("/facture")
 @CrossOrigin("*")
+@RequiredArgsConstructor
 public class FactureRestController {
 
     @Autowired

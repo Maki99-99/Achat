@@ -10,12 +10,13 @@ import tn.esprit.rh.achat.repositories.DetailFournisseurRepository;
 import tn.esprit.rh.achat.repositories.FournisseurRepository;
 import tn.esprit.rh.achat.repositories.ProduitRepository;
 import tn.esprit.rh.achat.repositories.SecteurActiviteRepository;
-
+import lombok.RequiredArgsConstructor;
 import java.util.Date;
 import java.util.List;
 
 @Service
 @Slf4j
+@RequiredArgsConstructor
 public class FournisseurServiceImpl implements IFournisseurService {
 
 	@Autowired

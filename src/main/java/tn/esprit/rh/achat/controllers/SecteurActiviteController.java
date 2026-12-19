@@ -5,13 +5,14 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import tn.esprit.rh.achat.entities.SecteurActivite;
 import tn.esprit.rh.achat.services.ISecteurActiviteService;
-
+import lombok.RequiredArgsConstructor;
 import java.util.List;
 
 @RestController
 @Api(tags = "Gestion des secteurs activites")
 @RequestMapping("/secteurActivite")
 @CrossOrigin("*")
+@RequiredArgsConstructor
 public class SecteurActiviteController {
 
 	@Autowired

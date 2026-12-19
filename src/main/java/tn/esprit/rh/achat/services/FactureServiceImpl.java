@@ -5,7 +5,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import tn.esprit.rh.achat.entities.*;
 import tn.esprit.rh.achat.repositories.*;
-
+import lombok.RequiredArgsConstructor;
 import javax.transaction.Transactional;
 import java.util.Date;
 import java.util.List;
@@ -14,6 +14,7 @@ import java.util.Set;
 @Service
 @Slf4j
 @Transactional
+@RequiredArgsConstructor
 public class FactureServiceImpl implements IFactureService {
 
 	@Autowired

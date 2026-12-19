@@ -6,7 +6,7 @@ import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.web.bind.annotation.*;
 import tn.esprit.rh.achat.entities.Reglement;
 import tn.esprit.rh.achat.services.IReglementService;
-
+import lombok.RequiredArgsConstructor;
 import java.util.Date;
 import java.util.List;
 
@@ -14,6 +14,7 @@ import java.util.List;
 @Api(tags = "Gestion des reglements")
 @RequestMapping("/reglement")
 @CrossOrigin("*")
+@RequiredArgsConstructor
 public class ReglementRestController {
 
     @Autowired

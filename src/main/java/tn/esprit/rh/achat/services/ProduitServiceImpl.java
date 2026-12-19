@@ -8,12 +8,13 @@ import tn.esprit.rh.achat.entities.Stock;
 import tn.esprit.rh.achat.repositories.CategorieProduitRepository;
 import tn.esprit.rh.achat.repositories.ProduitRepository;
 import tn.esprit.rh.achat.repositories.StockRepository;
-
+import lombok.RequiredArgsConstructor;
 import javax.transaction.Transactional;
 import java.util.List;
 
 @Service
 @Slf4j
+@RequiredArgsConstructor
 public class ProduitServiceImpl implements IProduitService {
 
 	@Autowired
