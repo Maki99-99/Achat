@@ -31,15 +31,15 @@ public class SpringFoxSwaggerConfig {
 				.securityContexts(Collections.singletonList(securityContext()))
 				.securitySchemes(Arrays.asList(apiKey()))
 				.select()
-				.apis(RequestHandlerSelectors.basePackage("tn.esprit.rh.achat.controllers"))
+				.apis(RequestHandlerSelectors.basePackage("com.esprit.examen.controller"))
 				.paths(PathSelectors.any())
 				.build();
 	}
 	
     private ApiInfo apiEndPointsInfo() {
         return new ApiInfoBuilder()
-                .title("API Achat")
-                .description("Documentation de l'API REST du projet Achat")
+                .title("My STOCK PROJECT")
+                .description("Micro-Service Documentation")
                 .version("1.0.0")
                 .build();
     }
